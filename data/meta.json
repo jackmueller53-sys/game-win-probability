@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-17T18:48:14.374Z",
+  "fetchedAt": "2026-12-18T14:42:19.978Z",
   "season": 2026,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "counts": {
     "batters": 200,
     "pitchers": 200,
@@ -9,5 +9,5 @@
     "stuffplus": 200
   },
   "errors": [],
-  "durationMs": 1752
+  "durationMs": 1616
 }
