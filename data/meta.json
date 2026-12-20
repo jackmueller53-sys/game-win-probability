@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:05:38.592Z",
+  "fetchedAt": "2026-12-20T18:06:53.656Z",
   "season": 2026,
   "date": "2026-12-20",
   "counts": {
@@ -9,5 +9,5 @@
     "stuffplus": 200
   },
   "errors": [],
-  "durationMs": 1902
+  "durationMs": 1828
 }
